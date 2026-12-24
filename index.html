@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#22372B">
+    <title>Nemora Project — The Seed</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="language-switch" aria-label="Language" data-i18n-aria-label="languageNav">
+        <button class="language-switch__button is-active" type="button" data-language="en" aria-label="English" data-i18n-aria-label="englishLabel" aria-pressed="true">EN</button>
+        <span class="language-switch__slash" aria-hidden="true">/</span>
+        <button class="language-switch__button" type="button" data-language="pt-BR" aria-label="Português" data-i18n-aria-label="portugueseLabel" aria-pressed="false">PT</button>
+      </nav>
+    </header>
+
+    <main class="landing">
+      <img class="landing__logo" src="assets/nemora-logo.svg" alt="Nemora Project logo">
+      <section class="landing__message" aria-labelledby="coming-message">
+        <h1 id="coming-message" data-i18n="message">Something is taking root.</h1>
+        <p data-i18n="comingSoon">COMING SOON</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="origin">Born in Florianópolis, Brazil</p>
+      <p data-i18n="credit">by Janaina Philippi</p>
+    </footer>
+  </body>
+</html>
